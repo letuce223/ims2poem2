@@ -1,0 +1,186 @@
+@font-face {
+   font-family: Maple;
+   src: url(MapleMono-Woff2/MapleMono-Regular.ttf.woff2);
+   font-weight: normal;
+}
+
+@font-face {
+   font-family: Maple;
+   src: url(MapleMono-Woff2/MapleMono-Italic.ttf.woff2);
+   font-style: italic;
+}
+
+/* Cursor */
+.cursor {
+   position: relative;
+   width: 24em;
+   margin: 0 auto;
+   border-right: 2px solid rgba(255, 255, 255, .75);
+   font-size: 20px;
+   text-align: center;
+   white-space: nowrap;
+   overflow: hidden;
+   transform: translateY(-50%);
+}
+
+/* Animation */
+.typewriter-animation {
+   animation:
+      typewriter 5s steps(50) 1s 1 normal both,
+      blinkingCursor 300ms steps(50) infinite normal;
+}
+
+.typewriter-animation2 {
+   animation:
+      typewriter 5s steps(50) 1s 1 normal both,
+      blinkingCursor 300ms steps(50) infinite normal;
+   animation-delay: 3s;
+}
+
+.typewriter-animation3 {
+   animation:
+      typewriter 5s steps(50) 1s 1 normal both,
+      blinkingCursor 300ms steps(50) infinite normal;
+   animation-delay: 6s;
+}
+
+@keyframes typewriter {
+   from {
+      width: 0;
+   }
+
+   to {
+      width: 100%;
+   }
+}
+
+@keyframes blinkingCursor {
+   from {
+      border-right-color: rgba(255, 255, 255, .75);
+   }
+
+   to {
+      border-right-color: transparent;
+   }
+}
+
+
+body {
+   background: lightpink;
+   font-family: Maple;
+   color: white;
+   font-style: italic;
+   font-size: 16pt;
+   position: relative;
+
+}
+
+
+.centertext {
+   text-align: center;
+
+}
+
+.leftbottomtext1 {
+   text-align: left;
+   position: absolute;
+   bottom: 100px;
+   left: 10px;
+}
+
+.leftbottomtext2 {
+   text-align: left;
+   position: absolute;
+   bottom: 0px;
+   left: 10px;
+}
+
+.rightbottomtext1 {
+   text-align: right;
+   position: absolute;
+   bottom: 100px;
+   right: 10px;
+}
+
+.rightbottomtext2 {
+   text-align: right;
+   position: absolute;
+   bottom: 0px;
+   right: 10px;
+}
+
+.righttoptext1 {
+   text-align: right;
+   position: absolute;
+   top: 100px;
+   right: 10px;
+}
+
+.righttoptext2 {
+   text-align: right;
+   position: absolute;
+   top: 330px;
+   right: 10px;
+}
+
+.righttoptext3 {
+   text-align: right;
+   position: absolute;
+   top: 400px;
+   right: 10px;
+}
+
+.lefttoptext1 {
+   text-align: left;
+   position: absolute;
+   top: 100px;
+   left: 10px;
+}
+
+.lefttoptext2 {
+   text-align: left;
+   position: absolute;
+   top: 330px;
+   left: 10px;
+}
+
+.lefttoptext3 {
+   text-align: left;
+   position: absolute;
+   top: 400px;
+   left: 10px;
+}
+
+
+.dollhouse {
+   width: 50%;
+   height: auto;
+   display: block;
+   margin-left: auto;
+   margin-right: auto;
+}
+
+.darkdollhouse {
+   width: 50%;
+   height: auto;
+   display: block;
+   margin-left: auto;
+   margin-right: auto;
+}
+
+a:link {
+   color: mintgreen;
+   text-decoration: none;
+}
+
+a:visited {
+   color: yellow;
+   text-decoration: none;
+}
+
+a:hover {
+   color: white;
+   text-decoration: none;
+}
+
+/* Add your CSS rules here */

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+  <title>leticia.dollhouse</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+
+  </style>
+</head>
+
+
+<body>
+  <img id="lightHouse" class="dollhouse" src="lights/dollhouse framed.png" alt="lightdollhouse" 
+  usemap="#dollhousemap" style="width:60%; height:auto; display:block;">
+
+  <map name="dollhousemap">
+    <area shape="poly" coords="2088,62,4154,1506,99,1556" alt="attic" href="attic.html">
+    <area shape="rect" coords="71,1571,2071,3555" alt="bedroom" href="bedroom.html">
+    <area shape="rect" coords="2132,1577,4121,3555" alt="dining room" href="diningroom.html">
+    <area shape="rect" coords="2138,3631,4160,5664" alt="foyer" href="foyer.html">
+    <area shape="rect" coords="66,3642,2071,5647" alt="kitchen" href="kitchen.html">
+  </map>
+
+  <br>
+
+ 
+  <p id="line1" class="cursor typewriter-animation">Hey girl, open the walls, play with your dolls </p>
+  <p id="line2" class="cursor typewriter-animation2"> We'll be a perfect family </p>
+  <p id="line3" class="cursor typewriter-animation3" style="opacity:1; visibility:hidden;"> When you walk away, is when we really play </p>
+
+  <img id="darkHouse" class="darkdollhouse" src="lights/dark.png" alt="darkdollhouse" 
+  usemap="#dollhousemap" style="position:absolute; top:0; left:20%; width:60%; height:auto; opacity:0;
+  z-index:2;">
+
+
+  <script src="https://cdn.jsdelivr.net/npm/image-map-resizer/js/imageMapResizer.min.js"></script>
+  <script>
+    imageMapResize();
+  </script>
+
+
+    <!-- added some js script as we discussed in class + ids, z-index -->
+ <script>
+    imageMapResize();
+
+    const line1Text = "Hey girl, open the walls, play with your dolls";
+    const line2Text = "We'll be a perfect family";
+    const line3Text = "When you walk away, is when we really play";
+
+    const line1 = document.getElementById("line1");
+    const line2 = document.getElementById("line2");
+    const line3 = document.getElementById("line3");
+    const dark = document.getElementById("darkHouse");
+
+    line1.textContent = line1Text;
+    line1.classList.add("line1-animation");
+
+    setTimeout(() => {
+      line2.textContent = line2Text;
+      line2.classList.add("line2-animation");
+    }, 3000);
+
+    setTimeout(() => {
+      line1.style.transition = "opacity 1s";
+      line2.style.transition = "opacity 1s";
+      line1.style.opacity = "0";
+      line2.style.opacity = "0";
+    }, 6000);
+
+    setTimeout(() => {
+      // Dark dollhouse fade in
+      dark.style.transition = "opacity 2s";
+      dark.style.opacity = "1";
+
+      // Line3 typewriter animation
+      line3.textContent = line3Text;
+      line3.style.transition = "opacity 1s";
+      line3.style.opacity = "1";
+      line3.style.visibility="visible";
+      line3.classList.add("line3-animation");
+
+      setTimeout(() => {
+        imageMapResize();
+      }, 2100);
+    }, 6000);
+  </script>
+
+</body>
+
+</html>
